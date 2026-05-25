@@ -1,0 +1,4 @@
+CREATE DATABASE ETL_ECommerceDB;
+GO
+USE ETL_ECommerceDB;
+GO
